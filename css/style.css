@@ -108,6 +108,8 @@ header {
     margin: 0;
 }
 
+
+
 @keyframes scrollMarquee {
     from { transform: translateX(100%); }
     to { transform: translateX(-100%); }

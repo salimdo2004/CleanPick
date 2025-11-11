@@ -21,6 +21,26 @@ document.addEventListener("click", (e) => {
     userMenu.style.display = "none";
   }
 });
+// Gestion du bouton de connexion es de  deconnexion
+
+btnLogout.addEventListener("click", (e) => {
+  e.preventDefault();
+
+  // Taille de la fenêtre
+  const width = 500;
+  const height = 500;
+
+  // Centrer la fenêtre
+  const left = (screen.width - width) / 2;
+  const top = (screen.height - height) / 2;
+
+  window.open(
+    "connexion.html",
+    "popupConnexion",
+    `width=${width},height=${height},left=${left},top=${top},resizable=no,scrollbars=no`
+  );
+});
+
 
 // Sélection de tous les dropdowns
 const dropdowns = document.querySelectorAll('.dropdown');
@@ -45,3 +65,5 @@ dropdowns.forEach(dropdown => {
     submenu.style.display = submenu.style.display === 'none' ? 'block' : 'none';
   });
 });
+
+
