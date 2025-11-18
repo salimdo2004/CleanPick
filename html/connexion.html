@@ -4,18 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Connexion</title>
-    <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../static/css/styles.css" />
 </head>
 <body>
   <div class="login-box">
     <h2 class="titles">Se connecter</h2>
-    <form>
-      <input type="text" placeholder="Nom d'utilisateur" required />
-      <input type="password" placeholder="Mot de passe" required />
-      <button type="submit">Connexion</button>
-       <h4>Vous n’avez pas de compte ? <a href="sign.html">Inscrivez-vous ici</a></h4>
+   <form action="../php/login.php" method="post">
+    <input type="text" name="pseudo" placeholder="Pseudo" required>
+    <input type="password" name="mot_de_passe" placeholder="Mot de passe" required>
+    <button type="submit">Se connecter</button>
+      <h4>Vous n’avez pas de compte ? <a href="signup.html">Inscrivez-vous ici</a></h4>
+      
     </form>
   </div>
 </body>
-<script src="app.js"></script>
+
+
 </html>

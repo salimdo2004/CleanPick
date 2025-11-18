@@ -1,0 +1,119 @@
+/* --- STYLE GÉNÉRAL --- */
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* --- CONTAINER PRINCIPAL --- */
+.signup-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 500px;
+  height: 500px;
+  overflow-y: auto;
+}
+
+/* --- TITRES --- */
+.titles {
+  margin-top: 10px;
+  font-size: 26px;
+  color: #8CC63F;
+  text-align: center;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+
+
+/* --- CHAMPS DE FORMULAIRE --- */
+input, select, textarea {
+  width: 90%;
+  
+  padding: 10px;
+  margin: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+textarea {
+  resize: none;
+}
+
+/* --- BOUTON --- */
+button {
+  width: 80%;
+  margin: 8px 50px;
+  padding: 10px;
+  background: #8CC63F;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #79b836;
+}
+
+/* --- LIENS ET TEXTE --- */
+h4 {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+a {
+  color: #8CC63F;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: medium;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #79b836;
+}
+
+/* --- ANIMATION --- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    color: #79b836;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    color: #8CC63F;
+    transform: translateY(0);
+  }
+}
+.checkbox-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px; /* espace entre les deux */
+  margin-top: 10px;
+  flex-wrap: wrap; /* permet de passer à la ligne sur petit écran */
+}
+
+.checkbox-line label {
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
